@@ -1,6 +1,6 @@
 # Maker
 Meow LU (MeowLu)
-[Maker's Personal Website](https://www.lianglu.uk/)
+[Maker's Personal Website](https://lumakes.com/)
 
 # Function
 stock_fun()
